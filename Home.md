@@ -1,0 +1,1 @@
+I was not able to get the Time Arduino library working for me in time. I used millis() here to create an alarm. Alarm time set and the current time would have to be changed in the code. 
